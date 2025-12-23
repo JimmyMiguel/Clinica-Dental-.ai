@@ -4,13 +4,13 @@
   "main": "src/index.ts",
   "license": "MIT",
   "scripts": {
-"dev": "nodemon --exec ts-node src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && nodemon --exec ts-node src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "vercel-build": "echo 'No build needed for Vercel node runtime'"
   },
   "engines": {
-"node": ">=20.0.0"
+    "node": ">=20.0.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
